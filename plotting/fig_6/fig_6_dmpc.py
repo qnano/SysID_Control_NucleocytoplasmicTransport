@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
-from utils import *
+from plotting.utils import *
 from plotting.fig_4_5.fig_step_response import step_scores
 
 

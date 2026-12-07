@@ -1,4 +1,4 @@
-from utils import * 
+from plotting.utils import * 
 from plotting.fig_4_5.fig_step_response import add_lines
 import matplotlib.pyplot as plt
 import matplotlib.colors as mcolors
@@ -138,6 +138,6 @@ if __name__ == "__main__":
     add_panel_label(axs["mpc_state"], "d", x_pt=-7.5, y_pt=2)
     add_panel_label(axs["rmse"], "e", y_pt=2, x_pt=-30)
     
-    plt.savefig('test4.pdf')
+    plt.savefig('figures/fig5_chirp_response.pdf')
     
     plt.show()

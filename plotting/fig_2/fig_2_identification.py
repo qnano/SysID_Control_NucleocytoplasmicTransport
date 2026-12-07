@@ -3,7 +3,7 @@ import matplotlib.colors as mcolors
 import matplotlib.pyplot as plt
 import numpy as np
 import scipy as sp
-from utils import *
+from plotting.utils import *
 import itertools
 
 def print_stats(scores):
@@ -117,6 +117,6 @@ if __name__ == "__main__":
     
     # Align top1/top2 separately from top3/botL
     fig.align_ylabels([axs["top1"], axs["top2"], axs["top3"], axs["botL"]])
-    plt.savefig("test.pdf")
+    plt.savefig("figures/fig2_identification.pdf")
     
     plt.show()

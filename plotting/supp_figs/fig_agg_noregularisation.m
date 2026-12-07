@@ -137,7 +137,6 @@ b = boxchart(ax2, op_labels, all_values, 'GroupByColor', group_labels, ...
     'ColorGroupWidth', 0.8, 'LineWidth', lw / 2, 'MarkerStyle', '.', 'MarkerSize', lw * 3);
 for k = 1:n_models
     b(k).BoxFaceColor = colors{k + 1};
-    hatchfill2_BoxChartOpt(b(k), hatch_styles{k}, 'HatchAngle', k * 90 + 45, 'HatchDensity', 60);
     b(k).MarkerColor = colors{k + 1};
     b(k).BoxWidth = 0.8;
 end

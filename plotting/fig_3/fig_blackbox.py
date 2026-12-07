@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import scipy as sp
-from utils import *
+from plotting.utils import *
 
 if __name__ == "__main__":
     plt.style.use("plotting/paper.mplstyle")
@@ -67,5 +67,5 @@ if __name__ == "__main__":
     add_panel_label(axs["prediction"], "a", y_pt=-4)
     add_panel_label(axs["nstep_rmse"], "b", y_pt=-4, x_pt=-30)
     
-    plt.savefig("test2.pdf")
+    plt.savefig("figures/fig3_blackbox_identification.pdf")
     plt.show()

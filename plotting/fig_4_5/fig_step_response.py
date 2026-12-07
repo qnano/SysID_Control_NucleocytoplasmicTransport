@@ -1,6 +1,6 @@
 from turtle import position
 
-from utils import * 
+from plotting.utils import * 
 import matplotlib.pyplot as plt
 
 from scikit_posthocs import posthoc_dunn
@@ -251,6 +251,6 @@ if __name__ == "__main__":
     add_panel_label(axs["rmse"], "e", y_pt=2,x_pt=-30)
     add_panel_label(axs["overshoot"], "f", x_pt=-30)
     
-    plt.savefig('test3.pdf')
+    plt.savefig('figures/fig4_step_response.pdf')
     
     plt.show()
