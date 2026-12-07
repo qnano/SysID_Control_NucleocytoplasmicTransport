@@ -1,0 +1,3 @@
+[submodule "FeedbackMicroscopy"]
+	path = FeedbackMicroscopy
+	url = https://github.com/UU-cellbiology/UU_SmartMicroscopy.git

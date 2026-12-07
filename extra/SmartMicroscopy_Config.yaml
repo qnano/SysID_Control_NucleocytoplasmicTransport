@@ -1,0 +1,242 @@
+advanced_inputs:
+  acquisition_order: auto
+  cal_file_path: cal_file.json
+  cali_coordinates:
+  - - 350
+    - 500
+  - - 400
+    - 450
+  - - 410
+    - 500
+  confocal:
+    gain: 700
+    laser_power: 0.5
+    pinhole: 1
+    resolution: 512
+    scan_time: 0.85
+  demo_path: ''
+  expectedHardwareDelay: 1
+  extra_zoom: 0
+  max_height: 700
+  offset: 0
+  pause_led: false
+  segmentation: Threshold
+  waiting_multichannel: 1
+functionalities_AutomaticPath:
+  avoidCollision: true
+  controller: Edge_pointer
+  edge_width: 600
+  illumination_type:
+  - wavegradient
+  - gradient
+  - solid
+  number_of_rings: 6
+  path_pos:
+  - - - 20
+      - 20
+    - 10
+    - 20
+  - - - 200
+      - 200
+    - 10
+    - 20
+  - - - 20
+      - 200
+    - 10
+    - 20
+  path_type:
+  - circle
+  - square
+  - circle
+  power_array:
+  - - 0
+    - 0
+    - 100
+  - - 0
+    - 0
+    - 100
+  - - 0
+    - 0
+    - 100
+functionalities_Neurons:
+  Cycle_length: 5
+  Cycle_pulseWidth: 3
+  ahead_distance: 30
+  inCycles: false
+  n_averages: 1
+  useRoiArea: true
+  use_wip: true
+  wip_dur: 6
+  wip_int: 30
+functionalities_PID_LEXY_SAM:
+  LEXY_control_parameter:
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  - nucleus_intensity
+  LEXY_normalization:
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  - max
+  LEXY_normalization_parameters:
+  - - 0
+    - 1
+  controller_type:
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  - OpenLoop
+  illuminate_disk: false
+  illuminate_nucleus: true
+  lqr_config:
+    input_cost_LQR:
+    - 1
+    measurement_covariance_LQR:
+    - 0.02
+    - 1.0e-07
+    state_cost_LQR:
+    - 10
+    - 10
+    - 100
+    state_covariance_LQR:
+    - 0.01
+    - 0.01
+    - 0.01
+    - 0.1
+    - 0.1
+    - 0.01
+    - 0.001
+    - 0.001
+  model_parameters:
+    k_ex: 0.0071
+    k_im: 0.00232
+    k_off: 0.0244
+    k_on: 0.00141
+    kp_c: 0.0
+    kp_n: 0.0274
+    x_init:
+    - 0.0
+    - 1.0
+    - 0.05
+    - 0.45
+  mpc_config:
+    input_cost:
+    - 1
+    input_derivative_cost: 0.01
+    measurement_covariance:
+    - 0.02
+    prediction_horizon: 15
+    reference_lookahead: true
+    state_cost:
+    - 500
+    state_covariance:
+    - 0.01
+    - 0.01
+    - 0.01
+    - 0.01
+    - 0.1
+  nucleus_size:
+  - 180
+  - 180
+  num_cells: 16
+  pid_config:
+    PID_coef:
+    - 2.8
+    - 0.013
+    - 0.0
+    use_antiwindup: false
+    use_gainscheduling: false
+  setpoint_array:
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  - - - 0
+      - 0
+  setpoint_name: custom
+general_inputs:
+  attenuation: '2.0'
+  cell_size:
+  - 250
+  - 250
+  channels:
+  - - 4-mCherry
+    - 100
+  coolLED: 10
+  file_name: fov_12_bleaching
+  folder_name: D:\USERS\Menno\261105_revision_control_trans_14
+  initPower: 5
+  microscope: micromanager_OPTO
+  model: LEXY_SAM
+  n_points_free_motion: 0
+  n_time_points: 320
+  time_interval_s: 15
+  use_zstack: false
+  z_device: ZDrive
+  z_end: 2
+  z_mode: relative
+  z_start: -2
+  z_step: 5

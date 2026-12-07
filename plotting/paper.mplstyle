@@ -1,0 +1,63 @@
+# plotting/lexy.mplstyle
+
+# --- Fonts (from update_axes.m) ---
+font.family: sans-serif
+font.sans-serif: Helvetica, Arial, DejaVu Sans
+font.size: 7
+axes.titlesize: 8
+axes.labelsize:  7
+xtick.labelsize: 6
+ytick.labelsize: 6
+legend.fontsize: 7
+mathtext.fontset: cm
+
+# Keep text editable as TrueType in PDF/SVG exports
+# pdf.fonttype: 42
+# ps.fonttype: 42
+# svg.fonttype: none
+
+# --- Axes & Ticks (from update_axes.m) ---
+# axes.linewidth: 0.5
+axes.edgecolor: 000000
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+# grid.color: 000000
+grid.alpha: 0.5
+# grid.linewidth: 0.5
+
+xtick.direction: out
+ytick.direction: out
+# xtick.major.width: 0.5
+# ytick.major.width: 0.5
+xtick.major.size: 1.5
+ytick.major.size: 1.5
+xtick.minor.visible: False
+ytick.minor.visible: False
+
+
+# --- Lines & Colors (from get_style.m: black + MATLAB "gem") ---
+lines.linewidth: 1.0
+axes.prop_cycle: cycler('color', ['000000', '0072BD', 'D95319', 'EDB120', '7E2F8E', '77AC30', '4DBEEE', 'A2142F'])
+hatch.linewidth: 0.5
+
+
+# --- Layout & Padding ---
+figure.constrained_layout.use: True
+figure.constrained_layout.h_pad: 0.02
+figure.constrained_layout.w_pad: 0.02
+figure.constrained_layout.hspace: 0.0
+figure.constrained_layout.wspace: 0.0
+
+# --- Legend & Background (from fig_7_lepto.m / fig_nrmse.m) ---
+# legend.fontsize: small
+legend.labelspacing: 0.35
+legend.handlelength: 1.5
+legend.fancybox: False
+legend.borderaxespad: 0.25
+legend.borderpad: 0.3
+legend.linewidth: 0.5
+# figure.facecolor: white
+# axes.facecolor: white
+# savefig.transparent: True
+# savefig.bbox: tight

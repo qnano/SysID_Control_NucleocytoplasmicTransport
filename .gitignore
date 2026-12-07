@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+figures/
+
+# Virtual environments
+.venv
+.env
+
+
+# Matlab files
+*.asv
+als_lib/
+startup.m
+
+# NN files
+*.pth
+
+# zed files
+.zed
+.venv
+
+
+# Linked data folders
+data/
+original_data/
+old/
+
+# These are too large for upload
+models/nlarx/*.mat
+plotting/*/*.mat

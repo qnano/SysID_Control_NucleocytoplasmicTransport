@@ -1,0 +1,29 @@
+[project]
+name = "lexy-paper"
+version = "0.1.0"
+description = "Code for System Identification and Control for Optogenetics in Mammalian Nucleocytoplasmic Transport"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepsi>=0.4.4",
+    "jax-sysid>=1.1.1",
+    "jaxlib==0.4.29",
+    "matplotlib>=3.10.6",
+    "onnx-pytorch>=0.1.5",
+    "onnxscript>=0.4.0",
+    "scikit-posthocs>=0.18.0",
+    "tifffile>=2026.1.28",
+    "uu-smartmicroscopy",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.1",
+]
+
+[tool.uv.sources]
+uu-smartmicroscopy = { path = "FeedbackMicroscopy/UU_SmartMicroscopy", editable = true }
+
+[tool.uv]
+# Overrides old numpy version in smart microscopy repository
+override-dependencies = ["numpy>=2"]
