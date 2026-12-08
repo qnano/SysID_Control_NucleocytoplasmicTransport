@@ -89,4 +89,4 @@ If you find this code useful in your research, please cite:
 
 ## Licence
 
-This code is licensed under the Creative Commons Attribution-ShareAlike 4.0 International Licence (CC BY-SA 4.0). You are free to share and adapt the material, provided appropriate credit is given and any derivatives are distributed under the same licence. See [creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the full terms.
+MIT, see [LICENSE](LICENSE)
