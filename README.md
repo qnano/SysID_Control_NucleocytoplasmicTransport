@@ -5,7 +5,7 @@ This repository contains all scripts used for data analysis, model identificatio
 - **Maintainer**: M.T.P. van Laarhoven ([m.t.p.vanlaarhoven@tudelft.nl](mailto:m.t.p.vanlaarhoven@tudelft.nl))
 - **Corresponding author**: C.S. Smith [c.s.smith@tudelft.nl](mailto:c.s.smith@tudelft.nl)
 - **Affiliation**: Delft University of Technology – Faculty of Mechanical Engineering
-- **Funding**: Supported by the Netherlands Organization for Scientific Research (NWO) Gravitation programme IMAGINE! (project number 24.005.009).
+- **Funding**: This publication is part of the project IMAGINE! (Innovative Microscopy and Guidance of Cells in their Native Environment) with file number 024.005.009 of the research programme Zwaartekracht 2021, which is (partly) financed by the Dutch Research Council (NWO) under Grant ID [https://doi.org/10.61686/DJWOR55071](https://doi.org/10.61686/DJWOR55071).
 
 ## Repository Structure
 
@@ -75,7 +75,7 @@ The code was developed and tested on **MATLAB R2026a (Version 26.1, Update 2)** 
 
 If you find this code useful in your research, please cite:
 
-> *Menno T.P. van Laarhoven, Alfredo Rates, Josiah B. Passmore, Shengling Shi, Ihor Smal, Lukas C. Kapitein, and Carlas S. Smith,** (2026). "System Identification and Control for Optogenetics in Mammalian Nucleocytoplasmic Transport." — DOI: [\<doi\>](https://doi.org/10.64898/2026.06.26.734178 <doi>)
+> *Menno T.P. van Laarhoven, Alfredo Rates, Josiah B. Passmore, Shengling Shi, Ihor Smal, Lukas C. Kapitein, and Carlas S. Smith,** (2026). "System Identification and Control for Optogenetics in Mammalian Nucleocytoplasmic Transport." — DOI: [https://doi.org/10.64898/2026.06.26.734178](https://doi.org/10.64898/2026.06.26.734178)
 
 ```bibtex
 @article{vanlaarhoven2026,
